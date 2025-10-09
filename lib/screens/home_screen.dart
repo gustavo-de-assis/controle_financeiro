@@ -1,4 +1,5 @@
 import 'package:controle_financeiro/widgets/sidebar.dart';
+import 'package:controle_financeiro/widgets/summary_cards_container.dart';
 import 'package:flutter/material.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -9,11 +10,8 @@ class HomeScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(title: const Text('Controle Financeiro')),
       drawer: const Sidebar(),
-      body: const Center(
-        child: Text(
-          'Bem-Vindo ao seu controle financeiro!',
-          style: TextStyle(fontSize: 18.0),
-        ),
+      body: const SingleChildScrollView(
+        child: Column(children: [SummaryCardsContainer()]),
       ),
     );
   }
