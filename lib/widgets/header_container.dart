@@ -23,6 +23,19 @@ class HeaderContainer extends StatelessWidget {
             ],
           ),
           Clock(),
+          SizedBox(
+            width: 500,
+            child: SearchBar(
+              hintText: 'Search',
+              backgroundColor: WidgetStateProperty.all(Colors.white),
+              leading: const Icon(Icons.search),
+              shape: WidgetStateProperty.all(
+                RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(16.0),
+                ),
+              ),
+            ),
+          ),
           CircleAvatar(
             radius: 20,
             backgroundImage: NetworkImage(
