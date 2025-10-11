@@ -38,7 +38,6 @@ class InfoCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Ícone + título
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [

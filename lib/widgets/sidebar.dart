@@ -5,27 +5,30 @@ class Sidebar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Drawer(
+    return Container(
+      width: 300, // largura fixa da sidebar
+      color: Colors.grey.shade200,
       child: ListView(
         padding: EdgeInsets.zero,
         children: [
           const DrawerHeader(
-            decoration: BoxDecoration(color: Colors.blue),
+            decoration: BoxDecoration(color: Colors.white),
             child: Text(
               'Menu',
-              style: TextStyle(color: Colors.white, fontSize: 24),
+              style: TextStyle(color: Colors.black, fontSize: 24),
             ),
           ),
           ListTile(
-            leading: const Icon(Icons.home),
-            title: const Text('Home'),
-            onTap: () {
-              Navigator.pop(context);
-            },
+            leading: const Icon(Icons.home, color: Colors.black),
+            title: const Text('Home', style: TextStyle(color: Colors.black)),
+            onTap: () {},
           ),
           ListTile(
-            leading: const Icon(Icons.settings),
-            title: const Text('Configurações'),
+            leading: const Icon(Icons.settings, color: Colors.black87),
+            title: const Text(
+              'Configurações',
+              style: TextStyle(color: Colors.black),
+            ),
             onTap: () {},
           ),
         ],
