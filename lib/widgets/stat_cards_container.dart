@@ -1,3 +1,8 @@
+import 'package:controle_financeiro/widgets/bar_chart/bar_charts.dart';
+import 'package:controle_financeiro/widgets/bar_chart_card.dart';
+import 'package:controle_financeiro/widgets/circular_chart/radial_bar_chart.dart';
+import 'package:controle_financeiro/widgets/pie_chart_card.dart';
+import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'stat_card.dart';
 
@@ -22,15 +27,16 @@ class StatCardsContainer extends StatelessWidget {
               "Recent ▼",
               style: TextStyle(fontSize: 12, color: Colors.grey),
             ),
-            content: Placeholder(), // será substituído por gráfico
+            // content: BarChartCard(), // será substituído por gráfico
+            content: BarCharts(),
           ),
           StatCard(
             title: "Top Category",
             action: Text(
-              "Recent ▼",
+              "2025 ▼",
               style: TextStyle(fontSize: 12, color: Colors.grey),
             ),
-            content: Placeholder(), // mock gráfico pizza
+            content: Expanded(child: RadialBarChartCard()),
           ),
         ],
       ),

@@ -24,9 +24,59 @@ class Sidebar extends StatelessWidget {
             onTap: () {},
           ),
           ListTile(
+            leading: const Icon(Icons.import_export, color: Colors.black87),
+            title: const Text(
+              'All Expenses',
+              style: TextStyle(color: Colors.black),
+            ),
+            onTap: () {},
+          ),
+          ListTile(
+            leading: const Icon(Icons.file_copy, color: Colors.black87),
+            title: const Text(
+              'Bills and Subscriptions',
+              style: TextStyle(color: Colors.black),
+            ),
+            onTap: () {},
+          ),
+          ListTile(
+            leading: const Icon(Icons.currency_exchange, color: Colors.black87),
+            title: const Text(
+              'Investments',
+              style: TextStyle(color: Colors.black),
+            ),
+            onTap: () {},
+          ),
+          ListTile(
+            leading: const Icon(Icons.credit_card, color: Colors.black87),
+            title: const Text('Cards', style: TextStyle(color: Colors.black)),
+            onTap: () {},
+          ),
+          ListTile(
+            leading: const Icon(Icons.track_changes, color: Colors.black87),
+            title: const Text('Goals', style: TextStyle(color: Colors.black)),
+            onTap: () {},
+          ),
+          ListTile(
+            leading: const Icon(Icons.tips_and_updates, color: Colors.black87),
+            title: const Text(
+              'Insights',
+              style: TextStyle(color: Colors.black),
+            ),
+            onTap: () {},
+          ),
+          ListTile(
+            leading: const Icon(Icons.timeline, color: Colors.black87),
+            title: const Text(
+              'Analytics',
+              style: TextStyle(color: Colors.black),
+            ),
+            onTap: () {},
+          ),
+          ListTile(
             leading: const Icon(Icons.settings, color: Colors.black87),
             title: const Text(
-              'Configurações',
+              'Settings',
               style: TextStyle(color: Colors.black),
             ),
             onTap: () {},
