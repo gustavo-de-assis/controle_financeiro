@@ -1,6 +1,5 @@
-import 'dart:convert';
+import 'package:controle_financeiro/services/pie_chart_service.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:syncfusion_flutter_gauges/gauges.dart';
 
 class RadialBarChartCard extends StatefulWidget {
@@ -12,27 +11,18 @@ class RadialBarChartCard extends StatefulWidget {
 
 class _RadialBarChartCardState extends State<RadialBarChartCard> {
   List<PieCategoryData> pieData = [];
+  final PieChartService _chartService = PieChartService();
 
   @override
   void initState() {
     super.initState();
-    _loadMockData();
+    _loadPieData();
   }
 
-  Future<void> _loadMockData() async {
-    final String response = await rootBundle.loadString(
-      'assets/mock_pie_data.json',
-    );
-    final List<dynamic> data = json.decode(response);
+  Future<void> _loadPieData() async {
+    final List<PieCategoryData> data = await _chartService.loadPieData();
     setState(() {
-      pieData = data
-          .map(
-            (item) => PieCategoryData(
-              category: item['category'],
-              value: (item['value'] as num).toDouble(),
-            ),
-          )
-          .toList();
+      pieData = data;
     });
   }
 
